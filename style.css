@@ -257,6 +257,7 @@ body {
 
 .offer-cta {
   width: 100%;
+  margin-top: auto;
   padding: 0.65rem 1rem;
   font-family: inherit;
   font-size: 0.85rem;
